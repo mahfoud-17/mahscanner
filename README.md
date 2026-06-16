@@ -17,6 +17,8 @@ fi termux so ay tool makhdoma b py takhdmlk
 ida ma3ndkch python roh chof ## Requirements
 bach t insttalih w ida rah 3andk dir had command:
 
+git clone https://github.com/mahfoud-17/mahscanner
+moaha hadi
 python mahfoudsc.py
 
 ## Made by
